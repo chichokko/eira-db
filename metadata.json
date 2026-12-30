@@ -1,0 +1,6 @@
+{
+  "name": "EsquemaDB",
+  "description": "Estudio mobile-first para crear y visualizar diagramas entidad-relación en tiempo real con código DBML, asistente de errores y exportación a SQL, SVG y PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
